@@ -32,9 +32,11 @@
 
 ## 🚀 Running Locally
 
-1. Open your terminal in this directory:
+1. Clone the repository and install dependencies:
    ```bash
-   cd "C:\Users\vedpr\.gemini\antigravity-ide\scratch\buzzparty-multiplayer"
+   git clone https://github.com/vedumeena01/buzzparty-multiplayer.git
+   cd buzzparty-multiplayer
+   npm install
    ```
 2. Start the game server:
    ```bash
