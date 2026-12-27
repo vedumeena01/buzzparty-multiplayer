@@ -1,7 +1,7 @@
-$src = "C:\Users\vedpr\.gemini\antigravity-ide\scratch\buzzparty-multiplayer"
-$tempDir = "C:\Users\vedpr\.gemini\antigravity-ide\scratch\netlify-staging"
-$zipLocal = "C:\Users\vedpr\.gemini\antigravity-ide\scratch\buzzparty-multiplayer\netlify-ready-game.zip"
-$zipDesktop = "C:\Users\vedpr\OneDrive\Desktop\netlify-ready-game.zip"
+$src = $PSScriptRoot
+$tempDir = Join-Path ([System.IO.Path]::GetTempPath()) "buzzparty-netlify-staging"
+$zipLocal = Join-Path $src "netlify-ready-game.zip"
+$zipDesktop = Join-Path ([Environment]::GetFolderPath("Desktop")) "netlify-ready-game.zip"
 
 if (Test-Path $tempDir) { Remove-Item -Recurse -Force $tempDir }
 New-Item -ItemType Directory -Force -Path $tempDir | Out-Null

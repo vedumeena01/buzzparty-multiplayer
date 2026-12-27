@@ -15,7 +15,7 @@
     "party-game",
     "realtime"
   ],
-  "author": "Antigravity Engineering",
+  "author": "Vedprakash Meena",
   "license": "MIT",
   "dependencies": {
     "@netlify/blobs": "^11.1.3",
